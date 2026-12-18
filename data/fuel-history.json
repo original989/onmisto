@@ -910,6 +910,33 @@
           "priceCents": 7890
         }
       }
+    },
+    {
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18T05:26:52.787Z",
+      "publishedDate": "2026-12-18",
+      "fuels": {
+        "1": {
+          "name": "upgDIESEL",
+          "priceCents": 9190
+        },
+        "2": {
+          "name": "A-95",
+          "priceCents": 7690
+        },
+        "4": {
+          "name": "Газ",
+          "priceCents": 5690
+        },
+        "5": {
+          "name": "EURO DIESEL",
+          "priceCents": 8990
+        },
+        "9": {
+          "name": "upg95",
+          "priceCents": 7890
+        }
+      }
     }
   ]
 }
